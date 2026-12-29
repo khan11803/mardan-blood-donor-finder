@@ -1,0 +1,5 @@
+uploads/private/*
+!uploads/private/.htaccess
+!uploads/private/index.php
+*.log
+.env
